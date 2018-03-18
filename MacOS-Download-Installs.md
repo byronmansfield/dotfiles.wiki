@@ -4,6 +4,12 @@ Here is the list of things you can download and install with clicks
 
 ## Developer Software
 
+### Golang
+
+[Golang](https://golang.org/dl/)
+
+After download and install, you will need to make sure you have a dedicated directory to house all of your go code and set `GOPATH` environment variable to it. Typically I have been setting it to `~/gocode`
+
 ### Docker
 
 [Docker](https://docs.docker.com/docker-for-mac/install/)
@@ -11,6 +17,36 @@ Here is the list of things you can download and install with clicks
 ### Python 3
 
 [Python 3](https://www.python.org/downloads/release/python-361/)
+
+### Virtual Box
+
+[Virtual box download page](https://www.virtualbox.org/wiki/Downloads)
+
+[Virtual box extension pack](https://www.virtualbox.org/wiki/Downloads)
+
+### Vagrant
+
+[Vagrant download](https://www.vagrantup.com/downloads.html)
+
+### GPG Mac Suite Tools Uninstaller
+
+Because the mac gpg suite sucks
+
+[Uninstaller download](https://gpgtools.tenderapp.com/kb/faq/uninstall-gpg-suite)
+
+Follow up with manual gpg2 and pinentry installation instructions found in the [list of gist](https://gist.github.com/byronmansfield/0d34447fcbd050f72a9e2a2e4883974c)
+
+### Packer
+
+[Packer download](https://www.packer.io/intro/getting-started/install.html)
+
+### Terraform
+
+[Terraform download](https://www.terraform.io/intro/getting-started/install.html)
+
+### Nmap
+
+[nmap download](https://nmap.org/download.html)
 
 ## Desktop Apps
 
@@ -53,3 +89,7 @@ Here is the list of things you can download and install with clicks
 ### Yubikey Manager
 
 [Yubikey Manager](https://www.yubico.com/support/knowledge-base/categories/articles/yubikey-neo-manager/)
+
+### XScreensaver
+
+[website with download instructions](https://www.jwz.org/xscreensaver/)
