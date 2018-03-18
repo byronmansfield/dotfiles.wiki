@@ -12,6 +12,6 @@ These are the easy click to install ones
 
 Things that are installed by command line
 
-[CLI Installs](https://github.com/byronmansfield/dotfiles/wiki/Command-Line-Installs)
+[CLI Installs](https://github.com/byronmansfield/dotfiles/wiki/MacOS-Command-Line-Installs)
 
 
