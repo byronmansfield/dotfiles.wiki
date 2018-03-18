@@ -1,22 +1,24 @@
 # Downloaded Software
 
-Here is the list of things you can download and install with clicks
+Here is the list of things you can download and install with easy clicks
 
 ## Developer Software
 
+These are development tools that I use a lot and might not have an official GUI desktop application, it might only be a cli
+
 ### Golang
 
-[Golang](https://golang.org/dl/)
+[Golang official download](https://golang.org/dl/)
 
 After download and install, you will need to make sure you have a dedicated directory to house all of your go code and set `GOPATH` environment variable to it. Typically I have been setting it to `~/gocode`
 
 ### Docker
 
-[Docker](https://docs.docker.com/docker-for-mac/install/)
+[Docker's official download](https://docs.docker.com/docker-for-mac/install/)
 
 ### Python 3
 
-[Python 3](https://www.python.org/downloads/release/python-361/)
+[Python 3's official release](https://www.python.org/downloads/release/python-361/)
 
 ### Virtual Box
 
@@ -52,7 +54,25 @@ Follow up with manual gpg2 and pinentry installation instructions found in the [
 
 [ctags download page](http://ctags.sourceforge.net/)
 
+### Keybase
+
+[keybase](https://keybase.io/docs/the_app/install_macos)
+
+### Gifsicle
+
+[Download page](https://www.lcdf.org/gifsicle/)
+
+### Imagemagick
+
+[Download page](https://legacy.imagemagick.org/script/binary-releases.php)
+
+### Ranger
+
+[Download page](https://ranger.github.io/)
+
 ## Desktop Apps
+
+These are Mac OS X GUI Desktop applications
 
 ### iTerm2
 
@@ -82,10 +102,6 @@ Follow up with manual gpg2 and pinentry installation instructions found in the [
 
 [Deluge](https://deluge-torrent.org/)
 
-### Keybase
-
-[keybase](https://keybase.io/docs/the_app/install_macos)
-
 ### KODI
 
 [kodi](https://kodi.tv/download)
@@ -97,15 +113,3 @@ Follow up with manual gpg2 and pinentry installation instructions found in the [
 ### XScreensaver
 
 [website with download instructions](https://www.jwz.org/xscreensaver/)
-
-### Gifsicle
-
-[Download page](https://www.lcdf.org/gifsicle/)
-
-### Imagemagick
-
-[Download page](https://legacy.imagemagick.org/script/binary-releases.php)
-
-### Ranger
-
-[Download page](https://ranger.github.io/)
