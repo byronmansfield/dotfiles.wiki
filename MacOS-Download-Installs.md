@@ -97,3 +97,15 @@ Follow up with manual gpg2 and pinentry installation instructions found in the [
 ### XScreensaver
 
 [website with download instructions](https://www.jwz.org/xscreensaver/)
+
+### Gifsicle
+
+[Download page](https://www.lcdf.org/gifsicle/)
+
+### Imagemagick
+
+[Download page](https://legacy.imagemagick.org/script/binary-releases.php)
+
+### Ranger
+
+[Download page](https://ranger.github.io/)
