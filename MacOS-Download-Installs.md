@@ -48,6 +48,10 @@ Follow up with manual gpg2 and pinentry installation instructions found in the [
 
 [nmap download](https://nmap.org/download.html)
 
+### CTAGS
+
+[ctags download page](http://ctags.sourceforge.net/)
+
 ## Desktop Apps
 
 ### iTerm2
