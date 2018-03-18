@@ -1,10 +1,10 @@
 ## Command Line Installs
 
-Software and tools that you install via the command line
+Software and tools that you install via the command line. Not all of them are listed here. The main critical ones are listed here. The others ones are listed in a [gist](https://gist.github.com/byronmansfield/0d34447fcbd050f72a9e2a2e4883974c) which has links to the other individual manual compile from source gists.
 
 ### pip
 
-If you have Python3 installed already
+If you have Python3 installed already (see the [Download to install docs](https://github.com/byronmansfield/dotfiles/wiki/MacOS-Download-Installs) for instructions on how to do this)
 
 ```
 curl -O https://bootstrap.pypa.io/get-pip.py
@@ -21,7 +21,7 @@ sudo easy_install pip
 
 ### AWS cli
 
-[aws cli](https://docs.aws.amazon.com/cli/latest/userguide/cli-install-macos.html)
+[AWS Official Install Instructions](https://docs.aws.amazon.com/cli/latest/userguide/cli-install-macos.html)
 
 or if Python3 and pip3 are installed
 
