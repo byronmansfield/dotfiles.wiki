@@ -1,14 +1,22 @@
-## Downloaded Software
+# Downloaded Software
 
 Here is the list of things you can download and install with clicks
 
-### iTerm2
-
-[iTerm2](https://www.iterm2.com/downloads.html)
+## Developer Software
 
 ### Docker
 
 [Docker](https://docs.docker.com/docker-for-mac/install/)
+
+### Python 3
+
+[Python 3](https://www.python.org/downloads/release/python-361/)
+
+## Desktop Apps
+
+### iTerm2
+
+[iTerm2](https://www.iterm2.com/downloads.html)
 
 ### Signal Messenger
 
