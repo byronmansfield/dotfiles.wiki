@@ -29,9 +29,25 @@ or if Python3 and pip3 are installed
 pip3 install awscli --upgrade --user
 ```
 
+### Oh-my-zsh
+
+```
+sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+```
+
+or follow their instructions from their [official site](http://ohmyz.sh/)
+
 ### VIM 8
 
 [gist compile from source instructions](https://gist.github.com/byronmansfield/e73ee8e12a85ae5c4793f30ced2b59ce)
+
+### Tmux
+
+I don't really recall how I installed it without `brew` but apparently I have. Here are a few links to get started
+
+[https://howchoo.com/g/ytkwotvkztq/using-the-iterm-2-and-tmux-integration](https://howchoo.com/g/ytkwotvkztq/using-the-iterm-2-and-tmux-integration)
+
+[http://fideloper.com/mac-vim-tmux](http://fideloper.com/mac-vim-tmux)
 
 ### HTOP
 
@@ -82,7 +98,11 @@ pip install keep
 
 Before installing anything with `brew install foo` please check the long list of how to compile and install from source on mac found in [this gist](https://gist.github.com/byronmansfield/0d34447fcbd050f72a9e2a2e4883974c)
 
-how to install coming soon
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+or read on their [official site](https://brew.sh/)
 
 ### goreleaser
 
@@ -109,3 +129,23 @@ docker pull binhex/arch-delugevpn
 ```
 
 [github repo](https://github.com/binhex/arch-delugevpn)
+
+### Tor cli
+
+```
+git clone https://git.torproject.org/tor.git
+```
+
+I don't have the details right now, you will have to research this, it's like the compile from source `./configure`, `make`, and `make install`
+
+### Torsocks
+
+```
+git clone https://git.torproject.org/torsocks.git
+```
+
+Don't forget to check out torify as well
+
+### FFMPEG
+
+Instructions of how to compile it from source is [here](https://trac.ffmpeg.org/wiki/CompilationGuide/macOS)
