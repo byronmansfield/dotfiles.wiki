@@ -13,6 +13,12 @@ python3 get-pip.py --user
 
 Or follow the instructions for the aws cli in the next steps link
 
+Yet another way you can install pip is through `easy_install` shown in [this article](https://hvops.com/articles/ansible-mac-osx/) like so:
+
+```
+sudo easy_install pip
+```
+
 ### AWS cli
 
 [aws cli](https://docs.aws.amazon.com/cli/latest/userguide/cli-install-macos.html)
@@ -23,5 +29,83 @@ or if Python3 and pip3 are installed
 pip3 install awscli --upgrade --user
 ```
 
+### VIM 8
+
+[gist compile from source instructions](https://gist.github.com/byronmansfield/e73ee8e12a85ae5c4793f30ced2b59ce)
+
+### HTOP
+
+[install HTOP from source gist](https://gist.github.com/byronmansfield/6c558ecd1a9ac8c0270a63c4298000a9)
+
+### Tig
+
+[install tig from source gist](https://gist.github.com/byronmansfield/29ad3638014afd5356e3782b2247e32a)
+
+### Tree
+
+[install foo from source gist](https://gist.github.com/byronmansfield/27de6ea2b1a4e6a6f69f219daccc3cc6)
+
+### Ansible
+
+[ansible install](https://hvops.com/articles/ansible-mac-osx/)
+
+Install with pip
+```
+sudo pip install ansible --quiet
+```
+
+### Keychain
+
+[github repo](https://github.com/funtoo/keychain)
+[official website](https://www.funtoo.org/Welcome)
+[release download page](https://github.com/funtoo/keychain/releases)
+
+### Password Store
+
+[gist compile from source instructions](https://gist.github.com/byronmansfield/435bd98993ccfc8a532e44a3f2558473)
+
+### Keep
+
+```
+pip install keep
+```
+
+[keep - hackernoon](https://hackernoon.com/keep-a-personal-shell-command-keeper-dac3ab488626)
+
+[keep - github](https://github.com/Orkohunter/keep)
+
+### Netcat
+
+[netcat - gist](https://gist.github.com/byronmansfield/b5ef771531e2c301f06bc3b201d0e716)
+
 ### Homebrew
 
+Before installing anything with `brew install foo` please check the long list of how to compile and install from source on mac found in [this gist](https://gist.github.com/byronmansfield/0d34447fcbd050f72a9e2a2e4883974c)
+
+how to install coming soon
+
+### goreleaser
+
+```
+go get github.com/goreleaser/goreleaser
+```
+
+or check out other alternatives [here](https://goreleaser.com/)
+
+### Todo list cli tool
+
+[Website with download](http://todolist.site/)
+
+or 
+
+```
+go install github.com/gammons/todolist
+```
+
+### Arch + Deluge + Split tunnel VPN docker container
+
+```
+docker pull binhex/arch-delugevpn
+```
+
+[github repo](https://github.com/binhex/arch-delugevpn)
